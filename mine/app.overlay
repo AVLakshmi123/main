@@ -1,0 +1,26 @@
+/ {
+    leds {
+        compatible = "gpio-leds";
+
+        led1: led_1 {
+            gpios = <&gpiod 13 GPIO_ACTIVE_HIGH>;
+            label = "Orange LED";
+        };
+
+        led2: led_2 {
+            gpios = <&gpiod 14 GPIO_ACTIVE_HIGH>;
+            label = "Red LED";
+        };
+
+        led3: led_3 {
+            gpios = <&gpiod 15 GPIO_ACTIVE_HIGH>;
+            label = "Blue LED";
+        };
+    };
+
+    aliases {
+        led1 = &led1;
+        led2 = &led2;
+        led3 = &led3;
+    };
+};

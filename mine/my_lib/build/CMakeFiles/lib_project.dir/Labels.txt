@@ -1,0 +1,13 @@
+# Target labels
+ lib_project
+# Source files and their labels
+/home/mirafra/zephyrproject/mine/my_lib/build/CMakeFiles/lib_project
+/home/mirafra/zephyrproject/mine/my_lib/build/CMakeFiles/lib_project.rule
+/home/mirafra/zephyrproject/mine/my_lib/build/CMakeFiles/lib_project-complete.rule
+/home/mirafra/zephyrproject/mine/my_lib/build/lib/src/lib_project-stamp/lib_project-build.rule
+/home/mirafra/zephyrproject/mine/my_lib/build/lib/src/lib_project-stamp/lib_project-configure.rule
+/home/mirafra/zephyrproject/mine/my_lib/build/lib/src/lib_project-stamp/lib_project-download.rule
+/home/mirafra/zephyrproject/mine/my_lib/build/lib/src/lib_project-stamp/lib_project-install.rule
+/home/mirafra/zephyrproject/mine/my_lib/build/lib/src/lib_project-stamp/lib_project-mkdir.rule
+/home/mirafra/zephyrproject/mine/my_lib/build/lib/src/lib_project-stamp/lib_project-patch.rule
+/home/mirafra/zephyrproject/mine/my_lib/build/lib/src/lib_project-stamp/lib_project-update.rule

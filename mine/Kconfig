@@ -1,0 +1,8 @@
+menu "My Custom Application Configuration"
+
+
+source "Kconfig.zephyr"
+config MY_LED_DELAY
+    int "LED blinking delay in milliseconds"
+
+endmenu

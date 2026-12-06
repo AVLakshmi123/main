@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/mirafra/zephyrproject/mine/my_lib/build/CMakeFiles/lib_project"
+		},
+		{
+			"file" : "/home/mirafra/zephyrproject/mine/my_lib/build/CMakeFiles/lib_project.rule"
+		},
+		{
+			"file" : "/home/mirafra/zephyrproject/mine/my_lib/build/CMakeFiles/lib_project-complete.rule"
+		},
+		{
+			"file" : "/home/mirafra/zephyrproject/mine/my_lib/build/lib/src/lib_project-stamp/lib_project-build.rule"
+		},
+		{
+			"file" : "/home/mirafra/zephyrproject/mine/my_lib/build/lib/src/lib_project-stamp/lib_project-configure.rule"
+		},
+		{
+			"file" : "/home/mirafra/zephyrproject/mine/my_lib/build/lib/src/lib_project-stamp/lib_project-download.rule"
+		},
+		{
+			"file" : "/home/mirafra/zephyrproject/mine/my_lib/build/lib/src/lib_project-stamp/lib_project-install.rule"
+		},
+		{
+			"file" : "/home/mirafra/zephyrproject/mine/my_lib/build/lib/src/lib_project-stamp/lib_project-mkdir.rule"
+		},
+		{
+			"file" : "/home/mirafra/zephyrproject/mine/my_lib/build/lib/src/lib_project-stamp/lib_project-patch.rule"
+		},
+		{
+			"file" : "/home/mirafra/zephyrproject/mine/my_lib/build/lib/src/lib_project-stamp/lib_project-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"lib_project"
+		],
+		"name" : "lib_project"
+	}
+}

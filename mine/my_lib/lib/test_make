@@ -1,0 +1,21 @@
+PREFIX ?= .
+OBJ_DIR ?= $(PREFIX)/obj
+LIB_DIR ?= $(PREFIX)/lib
+
+ifeq ($(findstring Windows, $(OS)),Windows)
+	DEL := rmdir /S /Q
+	MKDIR := mkdir
+else
+	DEL := rm -rf
+	MKDIR := mkdir -p
+endif
+
+all:
+	-$(MKDIR) "$(OBJ_DIR)"
+	-$(MKDIR) "$(LIB_DIR)"
+	$(CC) -c $(CFLAGS) -MD -Iinclude src/add.c -o $(OBJ_DIR)/add.o
+	$(AR) -rcs $(LIB_DIR)/libadd.a $(OBJ_DIR)/add.o
+
+clean:
+	$(DEL) "$(OBJ_DIR)" "$(LIB_DIR)"
+
