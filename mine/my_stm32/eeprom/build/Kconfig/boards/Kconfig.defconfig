@@ -1,0 +1,2 @@
+# Load Zephyr board defconfig descriptions.
+osource "/home/mirafra/zephyrproject/zephyr/boards/my_custom/stm32f401_custom/Kconfig.defconfig"
